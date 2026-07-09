@@ -68,7 +68,7 @@ graph TD
 
 The `.github/workflows/terraform.yml` file defines a comprehensive GitHub Actions workflow that executes validation steps on every push or pull request to the `main` branch:
 
-1. **Syntax Check** (`terraform fmt -check`): Ensures HCL configuration matches official formatting rules.
+1. **Syntax Check** (`terraform fmt -check`): Ensures HCL configuration matches official formatting Rules.
 2. **Code Validation** (`terraform validate`): Verifies the integrity and compatibility of all resources.
 3. **Execution Dry-run** (`terraform plan`): Generates and reviews dry-run configurations to identify potential issues before applying.
 
